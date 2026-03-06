@@ -1,0 +1,753 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+    <title>Babatunde Joel Etu | Data Scientist</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- ===== Modern 2026 Skills CSS (Embedded) ===== -->
+    <style>
+
+    .modern-skills {
+        padding: 100px 0;
+        background: linear-gradient(180deg, #f8f9fa 0%, #ffffff 100%);
+    }
+
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 40px;
+        margin-top: 60px;
+    }
+
+    .skill-card {
+        background: #ffffff;
+        padding: 50px 35px;
+        text-align: center;
+        border-radius: 20px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.05);
+        transition: all 0.4s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .skill-card h3 {
+        margin-top: 25px;
+        font-size: 1.4rem;
+        font-weight: 600;
+    }
+
+    .skill-card p {
+        font-size: 0.95rem;
+        color: #666;
+        margin-top: 10px;
+    }
+
+    .skill-icon {
+        font-size: 90px;
+        transition: all 0.4s ease;
+    }
+
+    /* Brand Colors */
+    .python { color: #3776AB; }
+    .ml { color: #6f42c1; }
+    .sql { color: #0d6efd; }
+    .dl { color: #fd7e14; }
+    .stats { color: #6c757d; }
+    .viz { color: #20c997; }
+
+    /* Premium Hover Animation */
+    .skill-card:hover {
+        transform: translateY(-15px);
+        box-shadow: 0 30px 60px rgba(0,0,0,0.12);
+    }
+
+    .skill-card:hover .skill-icon {
+        transform: scale(1.2);
+    }
+
+
+		/* ============================= */
+/* 2026 PROJECT CARD HOVER FX   */
+/* ============================= */
+
+.box.style2 {
+    transition: all 0.35s ease;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #ffffff;
+    position: relative;
+}
+
+/* Card Lift + Shadow */
+.box.style2:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+}
+
+/* Subtle border glow accent */
+.box.style2::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 18px;
+    border: 2px solid transparent;
+    transition: all 0.35s ease;
+    pointer-events: none;   /* 🔥 THIS FIXES YOUR BUTTON */
+}
+
+.box.style2:hover::after {
+    border-color: #2599ad; /* Modern indigo accent */
+}
+
+/* Image zoom effect */
+.box.style2 .image img {
+    transition: transform 0.5s ease;
+}
+
+.box.style2:hover .image img {
+    transform: scale(1.08);
+}
+
+/* Title animation */
+.box.style2 h3 {
+    transition: color 0.3s ease;
+}
+
+.box.style2:hover h3 {
+    color: #2599ad;
+}
+
+/* Button animation */
+.box.style2 .button.small {
+    transition: all 0.3s ease;
+}
+
+.box.style2:hover .button.small {
+    background-color: #2599ad;
+    color: #ffffff !important;
+    transform: translateY(-3px);
+}
+
+	/* ============================= */
+/* 2026 CTA BUTTON UPGRADE      */
+/* ============================= */
+
+.cta-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+
+/* Equal width buttons */
+.cta-buttons .button {
+    min-width: 220px;
+    text-align: center;
+    transition: all 0.35s ease;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+/* Primary Button */
+.primary-btn {
+    background: #2599ad;
+    color: #ffffff !important;
+    box-shadow: 0 10px 25px rgba(79, 70, 229, 0.3);
+}
+
+/* Primary Hover */
+.primary-btn:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(79, 70, 229, 0.45);
+    background: #2599ad;
+}
+
+/* Secondary Button */
+.secondary-btn {
+    background: transparent;
+    border: 2px solid #2599ad;
+    color: #2599ad !important;
+}
+
+/* Secondary Hover */
+.secondary-btn:hover {
+    background: #2599ad;
+    color: #ffffff !important;
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(79, 70, 229, 0.35);
+}
+
+/* ================================= */
+/* FORTY-STYLE DARK CONTACT SECTION  */
+/* ================================= */
+
+.contact-dark {
+    background: #1f2438;
+    color: #ffffff;
+    padding: 5rem 0;
+}
+
+.contact-dark h2,
+.contact-dark h4 {
+    color: #ffffff;
+}
+
+.contact-dark p {
+    color: #bfc3d9;
+}
+
+.contact-split {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 4rem;
+    margin-top: 3rem;
+}
+
+/* FORM SIDE */
+
+.contact-form label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+.contact-dark input,
+.contact-dark textarea {
+    background: #2a2f4a;
+    border: 1px solid #3b4060;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 0.8rem;
+}
+
+.contact-dark input:focus,
+.contact-dark textarea:focus {
+    border-color: #4F46E5;
+    box-shadow: 0 0 0 2px rgba(79,70,229,0.3);
+}
+
+/* BUTTONS */
+
+.contact-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.contact-buttons .button {
+    min-width: 180px;
+}
+
+/* INFO SIDE */
+
+.contact-info-box {
+    border-left: 1px solid #3b4060;
+    padding-left: 2rem;
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+.info-item i {
+    font-size: 1.2rem;
+    color: #4F46E5;
+    margin-top: 5px;
+}
+
+/* SOCIAL */
+
+.contact-social {
+    margin-top: 4rem;
+    text-align: center;
+}
+
+.contact-social .social li a {
+    color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.contact-social .social li a:hover {
+    color: #4F46E5;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 980px) {
+    .contact-split {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info-box {
+        border-left: none;
+        border-top: 1px solid #3b4060;
+        padding-left: 0;
+        padding-top: 2rem;
+    }
+}
+
+/* ============================= */
+/* DARK FORM FIELD STYLING FIX  */
+/* ============================= */
+
+.contact-form label {
+    font-size: 0.9rem;          /* Increased size */
+    font-weight: 600;           /* Stronger visibility */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.7rem;
+    display: block;
+    color: #ffffff;             /* Pure white */
+}
+
+/* Make ALL fields same dark color */
+.contact-dark input,
+.contact-dark textarea {
+    background: #2a2f4a !important;
+    border: 1px solid #3b4060;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 0.9rem;
+}
+
+/* Ensure consistent height */
+.contact-dark input {
+    height: 48px;
+}
+
+/* Focus effect */
+.contact-dark input:focus,
+.contact-dark textarea:focus {
+    border-color: #4F46E5;
+    box-shadow: 0 0 0 2px rgba(79,70,229,0.3);
+    outline: none;
+}
+
+/* ============================= */
+/* GLOBAL DARK BACKGROUND UPGRADE */
+/* ============================= */
+
+body {
+    background-color: #0f172a; /* Deep slate blue */
+    color: #e5e7eb;            /* Soft light gray text */
+}
+
+/* Light sections adjustment */
+.wrapper.style1,
+.wrapper.style2,
+.wrapper.style3 {
+    background-color: #111827;
+    color: #e5e7eb;
+}
+
+/* Header nav background */
+#header {
+    background: #0f172a;
+}
+
+/* Links */
+a {
+    color: #6366f1;
+}
+
+a:hover {
+    color: #818cf8;
+}
+
+/* ============================= */
+/* HERO HEADER TEXT WHITE FIX   */
+/* ============================= */
+
+#top header h1,
+#top header h2 {
+    color: #ffffff !important;
+}
+
+/* Optional: Improve hierarchy */
+#top header h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+
+#top header h2 {
+    font-size: 1.3rem;
+    font-weight: 400;
+    opacity: 0.9;
+}
+
+/* ============================= */
+/* PROJECT CARD PARAGRAPH FIX   */
+/* ============================= */
+
+.box.style2 p {
+    color: #000000 !important;
+}
+
+/* ============================= */
+/* CLICKABLE PROJECT CARD       */
+/* ============================= */
+
+.project-card {
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+/* Prevent text selection feel */
+.project-card h3,
+.project-card p {
+    pointer-events: none;
+}
+
+/* Keep button clickable */
+.project-card .button,
+.project-card .image {
+    pointer-events: auto;
+}
+
+/* GitHub icon spacing */
+.project-card .button i {
+    margin-right: 8px;
+}
+
+/* Hover Enhancement */
+.project-card:hover {
+    transform: translateY(-12px);
+}
+
+.about-text {
+    text-align: justify;
+}
+
+.projects-intro{
+    max-width: 900px;
+    margin: auto;
+    text-align: justify;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+.projects-intro{
+    max-width:900px;
+    margin:auto;
+    text-align:justify;
+    font-size:1.1rem;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+/* capability cards */
+
+.capability-section{
+    margin-top:40px;
+}
+
+.capability-card{
+    text-align:center;
+    padding:20px;
+}
+
+.capability-icon{
+    font-size:60px;
+    color:#00bfa6;
+    margin-bottom:15px;
+}
+
+.wrapper.style1{
+    padding-bottom: 30px;
+}
+
+.wrapper.style2{
+    padding-top: 30px;
+}
+
+/* Light background for About My Work section */
+
+.wrapper.style1.about-work{
+    background:#f5f7fa !important;
+}
+
+/* Dark readable text */
+
+.wrapper.style1.about-work h2,
+.wrapper.style1.about-work h3{
+    color:#000000;
+}
+
+.wrapper.style1.about-work p{
+    color:#000000;
+}
+
+    </style>
+</head>
+
+<body class="is-preload">
+
+<nav id="nav">
+    <ul class="container">
+        <li><a href="index.html#top">About</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- About My Work -->
+
+<section class="wrapper style1 about-work">
+    <div class="container">
+
+        <header class="major">
+            <h2>What I Do</h2>
+        </header>
+
+        <p class="projects-intro">
+            I design and develop data-driven systems that transform complex datasets
+            into actionable insights. My work focuses on building machine learning
+            models, predictive analytics solutions, and intelligent systems that help
+            organizations make faster and more accurate decisions.
+        </p>
+
+        <p class="projects-intro">
+            My projects span industries including healthcare, cybersecurity, HR
+            analytics, retail intelligence, and tourism analytics. Each project
+            demonstrates my ability to translate business problems into scalable
+            machine learning solutions using Python, statistics, and modern ML
+            frameworks.
+        </p>
+
+        <!-- Capability Highlights -->
+
+        <div class="row capability-section">
+
+            <div class="col-4 col-12-medium">
+                <div class="capability-card">
+                    <i class="fa-solid fa-brain capability-icon"></i>
+                    <h3>Machine Learning</h3>
+                    <p>Building predictive models and intelligent systems using
+                    supervised and unsupervised learning techniques.</p>
+                </div>
+            </div>
+
+            <div class="col-4 col-12-medium">
+                <div class="capability-card">
+                    <i class="fa-solid fa-chart-line capability-icon"></i>
+                    <h3>Advanced Analytics</h3>
+                    <p>Applying statistical analysis and exploratory data analysis
+                    to uncover patterns and actionable insights.</p>
+                </div>
+            </div>
+
+                <div class="col-4 col-12-medium">
+                <div class="capability-card">
+                    <i class="fa-solid fa-server capability-icon"></i>
+                    <h3>Database Management</h3>
+                    <p>Designing, querying, and optimizing relational databases to support
+                    scalable analytics and machine learning workflows.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Projects -->
+<article id="portfolio" class="wrapper style3">
+    <div class="container">
+        <header>
+            <h2>More Project</h2>
+            <p>Extended portfolio showcasing advanced work.</p>
+        </header>
+
+        <div class="row">
+
+            <div class="col-4 col-6-medium col-12-small">
+                <article class="box style2 project-card"
+                        onclick="window.open('https://github.com/Babatunde80/heart-disease-prediction-ml', '_blank')"
+                        role="link"
+                        tabindex="0"
+                        onkeypress="if(event.key === 'Enter'){ window.open('https://github.com/Babatunde80/heart-disease-prediction-ml', '_blank'); }">
+
+                    <a href="https://github.com/Babatunde80/heart-disease-prediction-ml"
+                    target="_blank"
+                    class="image featured"
+                    onclick="event.stopPropagation();">
+                        <img src="images/Heart Disease Prediction 1.png" alt="Heart Disease Prediction Project" />
+                    </a>
+
+                    <h3>Heart Disease Prediction for Health Care</h3>
+                    <p>A comprehensive machine learning-based system for predicting diabetes risk using clinical health indicators and methods.</p>
+
+                    <a href="https://github.com/Babatunde80/heart-disease-prediction-ml"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button small"
+                    onclick="event.stopPropagation();">
+
+                        <i class="fa-brands fa-github"></i> View on GitHub</a>
+
+                </article>
+            </div>
+
+            <div class="col-4 col-6-medium col-12-small">
+                <article class="box style2 project-card"
+                        onclick="window.open('https://github.com/Babatunde80/Predictive-Analytics-and-Forecasting-in-Excel', '_blank')"
+                        role="link"
+                        tabindex="0"
+                        onkeypress="if(event.key === 'Enter'){ window.open('https://github.com/Babatunde80/Predictive-Analytics-and-Forecasting-in-Excel', '_blank'); }">
+
+                    <a href="https://github.com/Babatunde80/Predictive-Analytics-and-Forecasting-in-Excel"
+                    target="_blank"
+                    class="image featured"
+                    onclick="event.stopPropagation();">
+                        <img src="images/Predictive Analysis.png" alt="Heart Disease Prediction Project" /></a>
+
+                    <h3>Predictive Analytics & Forecasting in Excel</h3>
+                    <p>A comprehensive predictive analytics and time series forecasting project built entirely in Excel, implementing multiple forecasting methodologies.</p>
+
+                    <a href="https://github.com/Babatunde80/Predictive-Analytics-and-Forecasting-in-Excel"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="button small"
+                    onclick="event.stopPropagation();">
+
+                        <i class="fa-brands fa-github"></i> View on GitHub</a>
+
+                </article>
+            </div>
+        </div>
+    </div> <br><br>
+           <div class="portfolio-pagination">
+                <a href="index.html" class="button large">
+                ← Previous Page
+                </a>
+            </div>
+</article>
+
+<!-- Contact -->
+<article id="contact" class="wrapper contact-dark">
+    <div class="container">
+
+        <header class="align-center">
+            <h2>Let's Connect</h2>
+            <p>Open to remote roles, collaborations & ML engineering opportunities.</p>
+        </header>
+
+        <div class="contact-split">
+
+            <!-- LEFT: FORM -->
+            <form action="https://formspree.io/f/xdawokpk" method="POST">
+
+            <input type="hidden" name="_subject" value="New message from portfolio website">
+
+    <div class="row gtr-uniform">
+
+        <div class="col-6 col-12-small">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required />
+        </div>
+
+        <div class="col-6 col-12-small">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="col-12">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+        </div>
+
+        <div class="col-12 contact-buttons">
+            <button type="submit" class="button primary large">
+                Send Message
+            </button>
+            <button type="reset" class="button alt large">
+                Clear
+            </button>
+        </div>
+
+    </div>
+
+</form>
+
+            <!-- RIGHT: CONTACT INFO -->
+            <div class="contact-info-box">
+
+                <div class="info-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>etu.tunde@gmail.com</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+234 7032457924</p>
+                    </div>
+                </div>
+
+                <div class="info-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>Lagos, Nigeria</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- SOCIAL -->
+        <!-- SOCIAL -->
+        <div class="contact-social">
+            <ul class="social">
+                <li>
+                    <a href="https://www.linkedin.com/in/babatunde-joel-etu/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="icon brands fa-linkedin-in">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://github.com/Babatunde80"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="icon brands fa-github">
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+    </div>
+</article>
+
+        <footer>
+            <ul id="copyright">
+                <li>&copy; 2026 Babatunde Joel Etu</li>
+            </ul>
+        </footer>
+    </div>
+</article>
+
+<script src="assets/js/jquery.min.js"></script>
+<script src="assets/js/jquery.scrolly.min.js"></script>
+<script src="assets/js/browser.min.js"></script>
+<script src="assets/js/breakpoints.min.js"></script>
+<script src="assets/js/util.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
